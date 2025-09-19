@@ -1,0 +1,12 @@
+baseURL = "/"
+languageCode = "pt-br"
+title = "Nathália 🖤 Latina Cutie"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  version = "1.0.0"
+  description = "Prazer, sou a Luna ✨, 27 anos, cheia de energia e um toque de malícia. Vem descobrir?"
